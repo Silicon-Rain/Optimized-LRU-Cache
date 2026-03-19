@@ -1,0 +1,67 @@
+# Visual Studio / .NET
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+**/bin/
+**/obj/
+
+# Rider
+.idea/
+*.sln.iml
+
+# NuGet
+*.nupkg
+packages/
+.nuget/
+
+# Dotnet publish
+publish/
+artifacts/
+
+# BenchmarkDotNet artifacts
+BenchmarkDotNet.Artifacts/
+
+# Logs and temporary files
+*.log
+TestResults/
+*.trx
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# User-specific files
+*.userprefs
+*.vsix
+
+# Coverage
+*.coverage
+*.coveragexml
+coverage.opencover.xml
+
+# JetBrains Rider
+.idea/
+/.idea/
+
+# Resharper
+_ReSharper*/
+*.ReSharper
+
+# Dotnet tools and caches
+project.lock.json
+project.fragment.lock.json
+obj/**/project.assets.json
+**/obj/**/project.assets.json
+
+# Secrets
+secrets.json
+
+# Database
+*.db
